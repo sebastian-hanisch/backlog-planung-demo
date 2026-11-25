@@ -1,7 +1,6 @@
 # Backlog planen – Reihenfolge, Quartal und Termin – Streamlit-Demo
 
-<!-- TODO nach dem Deploy: direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-backlog-planung-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-backlog-planung-demo.streamlit.app/)**
 
 Fall-Demo für die Website „Sebastian Hanisch – Operations Research und Machine Learning“ (`demos.html`). Vehikel ist ein **erfundenes Backlog**: Items mit Story Points, einer WSJF-Bewertung
 (Geschäftswert, Zeitkritikalität, Risikominderung) und Abhängigkeiten, dazu eine Velocity-Historie. Die Demo baut daraus einen **Quartalsplan** unter Kapazität und Abhängigkeiten (Reihenfolge nach
