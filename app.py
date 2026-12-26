@@ -89,6 +89,19 @@ Weiter unten: die **Kernfrage**, die **Begründung der Reihenfolge**, die **Term
 """
 )
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/backlog-planung-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Ein Team hat mehr Aufgaben, als in ein Quartal passen, und manche Aufgaben können erst beginnen, wenn andere fertig sind. Eine naheliegende Regel sortiert nach Nutzen je Aufwand. Sie bewertet aber jede Aufgabe für sich: Eine Vorarbeit mit wenig eigenem Nutzen rutscht nach hinten, obwohl eine wertvolle Aufgabe auf sie wartet.
+
+Die Demo vergleicht diese Rangliste mit einem Plan, den ein Rechner über alle Aufgaben und alle Abschnitte des Zeitraums (Sprints) zugleich sucht. Sie zeigt außerdem, wie fest die Rangfolge bei unsicheren Schätzungen steht und wie verlässlich ein Termin aus der bisherigen Arbeitsgeschwindigkeit ist. Alle Daten sind erfunden.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/backlog-planung-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 st.caption("🔗 Die Adresszeile oben spiegelt Ihre aktuelle Konfiguration wider – einfach kopieren, um ein Szenario zu teilen.")
 
 load_permalink_settings()
@@ -333,6 +346,25 @@ with st.expander("🔧 Wie wir das erreichen – vollständiger Methodenvergleic
         )
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/backlog-planung-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind $n$ Items mit Story Points, drei Bewertungsteilen und Vorgängern; gesucht ist, welche Items in welchen der $K$ Sprints stehen, damit die Summe der Werte möglichst groß ist.
+
+| Symbol | Bedeutung |
+|---|---|
+| $s_i$ | Story Points von Item $i$ |
+| $c_{i1}, c_{i2}, c_{i3}$ | Geschäftswert, Zeitkritikalität, Risikominderung von Item $i$ |
+| $w_1, w_2, w_3$ | Gewichte der Bewertungsteile |
+| $f_i$ | Eigenwertfaktor (Blocker-Faktor bei Items, die andere blockieren, sonst 1) |
+| $E$ | Menge der Paare $(p, i)$: $p$ ist Vorgänger von $i$ |
+| $C$, $K$ | Kapazität je Sprint, Zahl der Sprints |
+| $x_{it}$ | 1, wenn Item $i$ in Sprint $t$ steht |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/backlog-planung-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(
         "**Lesehilfe.** Gegeben sind $n$ Items mit Story Points, drei Bewertungsteilen und Vorgängern; gesucht ist, welche Items in welchen der $K$ Sprints stehen, "
         "damit die Summe der Werte möglichst groß ist."
