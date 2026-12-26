@@ -126,7 +126,7 @@ Von den 800 Plan-Läufen der Messreihe wurde die Optimalität in 14 innerhalb de
 
 **Annahmen**
 
-- Das Backlog ist erfunden: Story Points aus 1, 2, 3, 5, 8 (und 13, 21 bei den „großen“ Items), drei Bewertungsteile je Item auf der WSJF-Skala 1, 2, 3, 5, 8, 13, 20, Abhängigkeiten zufällig (70 % der Vorgänger aus demselben Epic, ein Epic umfasst 5 bis 10 Items).
+- Das Backlog ist erfunden: Story Points aus 1, 2, 3, 5, 8 (und 13, 21 bei den „großen“ Items), drei Bewertungsteile je Item auf der WSJF-Skala 1, 2, 3, 5, 8, 13, 20, Abhängigkeiten zufällig (jeder Vorgänger wird mit 70 % Wahrscheinlichkeit unter den früheren Items desselben Epics gezogen, falls es welche gibt, sonst unter allen früheren Items; ein Epic umfasst 5 bis 10 Items).
 - Ein Vorgänger muss in einem früheren Sprint stehen als sein Nachfolger; ein Item, dessen Vorgängerkette länger ist als das Quartal, kommt nie in den Plan.
 - Der Wert eines Items ist sein Eigenwertfaktor mal die gewichtete Summe der drei Bewertungsteile; Ziel des Plans ist die Summe der Werte aller im Quartal gewählten Items. Mehr als ein Ziel (etwa Wert und Risiko) gibt es nicht.
 - Die Velocity der Historie ist lognormal mit dem gewählten Variationskoeffizienten, von Sprint zu Sprint unabhängig, mit der Planungskapazität als Mittel; der Zuwachs je Sprint ist ein eigener Zufall. Diesen wahren Prozess kennt die Demo, ein echtes Team nicht.

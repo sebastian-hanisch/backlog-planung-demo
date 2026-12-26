@@ -80,7 +80,7 @@ def make_instance(n: int, dep: float, enabler: float, big: int, corr: float, see
         latent = corr * z_sp + np.sqrt(1.0 - corr**2) * e
         idx = np.minimum(np.searchsorted(cdf, ndtr(latent)), len(C.SCALE) - 1)
         comps[:, c] = np.array(C.SCALE)[idx]
-    # Epics: aufeinanderfolgende Blöcke von 5 bis 10 Items; 70 % der Vorgänger kommen aus dem eigenen Epic
+    # Epics: aufeinanderfolgende Blöcke von 5 bis 10 Items; jeder Vorgänger wird zu 70 % im eigenen Epic gesucht (Anteil im Ergebnis niedriger)
     epic = np.zeros(n, dtype=int)
     start = np.zeros(n, dtype=int)
     i, e_id = 0, 0
